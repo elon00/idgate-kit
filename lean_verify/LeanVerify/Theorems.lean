@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms idgate_kit_reentrancy_blocked
+#print axioms idgate_kit_underpaid_rejected
+#print axioms idgate_kit_zero_owner_rejected
+#print axioms idgate_kit_mint_preserves_cap
+#print axioms idgate_kit_mint_conserves_supply_diff
+end LeanVerify
