@@ -1,12 +1,9 @@
+-- Grounded in idgate-kit (contracts/core/BaseDappContract.sol, contracts/interfaces/IBaseDapp.sol, test/BaseDappContract.t.sol)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
+def idgate_kitUnitCostWei : Nat := 100000
+def idgate_kitMaxCap : Nat := 10000
+def idgate_kitDecimals : Nat := 18
+inductive IdgateKitErr where
+  | ok | unauthorized | reentrancyDetected | zeroAddress | underpaid | capExceeded
   deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
 end LeanVerify
